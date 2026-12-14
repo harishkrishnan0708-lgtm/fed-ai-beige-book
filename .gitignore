@@ -1,0 +1,14 @@
+# Secrets: never commit
+.env
+
+# Python environments (rebuild with: pip install -r requirements.txt)
+.venv/
+.venv-old/
+
+# Jupyter and system files
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+
+# Scratch notebook
+Untitled.ipynb
