@@ -4,7 +4,7 @@
 
 Harish Krishnan · University of Illinois Urbana-Champaign · December 2026
 
-📄 **Paper:** [Krishnan_Fed_AI_Beige_Book.pdf](Krishnan_Fed_AI_Beige_Book.pdf)
+**Paper:** [Krishnan_Fed_AI_Beige_Book.pdf](Krishnan_Fed_AI_Beige_Book.pdf)
 
 AI could pull the Federal Reserve's two goals in opposite directions: it may displace workers (maximum employment) or raise productivity (stable prices). This project measures how often the Beige Book, the Fed's eight-times-a-year survey of business conditions in its 12 districts, discusses AI, and what kind of AI effect businesses describe.
 
